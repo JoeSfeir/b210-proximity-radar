@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+config.json
+selftest_radar_*.png
+.DS_Store
+Thumbs.db
